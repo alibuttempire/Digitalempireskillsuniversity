@@ -148,7 +148,7 @@ export function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
             <Link href="/privacy" style={{ color: "inherit" }}>Privacy policy</Link>
             <Link href="/terms" style={{ color: "inherit" }}>Terms &amp; conditions</Link>
-            <Link className="inline-flex items-center gap-1.5" href="/admin" style={{ color: "#f2cc76" }}><LockKeyhole size={13} aria-hidden="true" /> Admin Login</Link>
+            <Link className="inline-flex min-h-10 items-center justify-center gap-2 rounded-full border border-[#f2cc76]/60 bg-[#f2cc76]/10 px-4 py-2 text-xs font-semibold text-[#f2cc76] shadow-sm transition-colors hover:border-[#f2cc76] hover:bg-[#f2cc76] hover:text-[#081c40] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f2cc76] motion-reduce:transition-none" href="/admin"><LockKeyhole size={15} aria-hidden="true" /> Admin Login</Link>
           </div>
         </div>
       </div>
